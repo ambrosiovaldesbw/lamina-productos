@@ -51,7 +51,9 @@ flowchart TD
 
 - [Lámina original del hervidor eléctrico](https://raw.githubusercontent.com/ambrosiovaldesbw/lamina-productos/main/ChatGPT%20Image%2025%20ago%202026%2C%2011_04_53%20a.m..png) · Vista explotada, mapa de interfaces y señales acústicas.
 
-Sin archivo editable de la lámina, documentación de las herramientas empleadas, bocetos previos ni video demostrativo en las fuentes revisadas.
+- [Ver video demostrativo de Lámina de productos](https://ambrosiovaldesbw.github.io/Miportafolio/videos/demostracion-lamina-productos.mp4) · Recorrido del archivo original en el visor, con acercamientos a la vista explotada, el mapa de interfaces y las referencias acústicas.
+
+Faltan el archivo editable, bocetos anteriores y documentación sobre las herramientas de producción de la lámina.
 
 ## Resultado y aprendizajes
 
